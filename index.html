@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fróes Minds - Agência de Desenvolvimento Web</title>
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="assets/favicon.png">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <img src="assets/logo.png" alt="Fróes Minds Logo" class="logo-img">
+            <span>Fróes Minds</span>
+        </div>
+
+        <!-- MENU RESPONSIVO -->
+        <button class="menu-toggle" id="menuToggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="nav-menu" id="navMenu">
+            <a href="#home">Home</a>
+            <a href="#about">Sobre</a>
+            <a href="#services">Serviços</a>
+            <a href="#contact">Contato</a>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <img src="assets/logo.png" alt="Fróes Minds Logo" class="logo-img-hero">
+            <h1>Bem-vindo à <span class="hero-highlight">Fróes Minds</span></h1>
+            <p>Criamos sites modernos, rápidos e estratégicos para destacar sua marca e conquistar mais clientes.</p>
+            <div class="hero-buttons">
+                <button class="cta-button"
+                    onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">Começar
+                    Projeto</button>
+                <button class="secondary-button"
+                    onclick="document.getElementById('services').scrollIntoView({behavior: 'smooth'})">Ver Serviços</button>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ABOUT SECTION -->
+    <section class="about" id="about">
+        <div class="container">
+            <h2>Sobre Nós</h2>           
+            <p>A Fróes Minds nasceu para ajudar empresas a se destacarem no ambiente digital.</p>            
+            <p>Desenvolvemos sites modernos, estratégicos e pensados para conversão, criando experiências que valorizam sua marca e
+            aumentam sua presença online.</p>
+            <p>Mais do que criar websites, construímos soluções digitais que impulsionam negócios.</p>
+            
+        </div>
+    </section>
+    
+    <!-- SERVICES SECTION -->
+    <section class="services" id="services">
+        <div class="container">
+            <h2>Nossos Serviços</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <h3>Websites</h3>
+                    <p>Desenvolvimento de sites modernos, responsivos e estratégicos, criados para fortalecer sua marca, transmitir
+                    credibilidade e transformar visitantes em clientes.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Performance</h3>
+                    <p>Sites rápidos, otimizados e preparados para oferecer máxima performance, garantindo uma navegação fluida e melhor
+                    experiência para o usuário.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Design</h3>
+                    <p>Interfaces profissionais, intuitivas e visualmente impactantes, desenvolvidas para destacar sua empresa e criar uma
+                    presença digital marcante.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- CONTACT SECTION -->
+    <section class="contact" id="contact">
+        <div class="container contact-wrapper">
+            <div class="contact-info">
+                <h2>Entre em Contato</h2>
+                <p>Pronto para começar seu projeto?</p>
+                <p>Entre em contato conosco e transforme sua ideia em realidade!</p>
+                <p>Respondemos em até 24 horas.</p>
+            </div>
+    
+            <div class="contact-right">
+                <form class="contact-form" id="contactForm" novalidate>
+                    <div class="form-group">
+                        <input type="text" id="name" placeholder="Seu Nome" />
+                        <span class="error-msg" id="nameError">Por favor, insira seu nome.</span>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" placeholder="Seu Email" />
+                        <span class="error-msg" id="emailError">Por favor, insira um email válido.</span>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" id="phone" placeholder="Seu Telefone" />
+                        <span class="error-msg" id="phoneError">Por favor, insira um telefone válido.</span>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" placeholder="Sua Mensagem" rows="5"></textarea>
+                        <span class="error-msg" id="messageError">Por favor, insira sua mensagem.</span>
+                    </div>
+                    <button type="submit" class="cta-button">Enviar Mensagem</button>
+                </form>
+    
+                <div class="success-msg" id="successMsg">
+                    ✅ Mensagem enviada com sucesso! Entraremos em contato em breve.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-wrapper">
+            <div class="footer-brand">
+                <img src="assets/logo.png" alt="Fróes Minds Logo" class="logo-img">
+                <span>Fróes Minds</span>
+            </div>
+            <p class="footer-copy">© 2025 Fróes Minds. Todos os direitos reservados.</p>
+            
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
